@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.cache/
+*.log
+
+# Capacitor native projects (generated)
+android/
+ios/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Environment
+.env
+.env.local
